@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320"
+    viewBox="0 0 900 320" role="img" aria-label="◈ COMMIT FREQUENCY OVER TIME ◈">
+  <rect width="900" height="320" rx="6" fill="#0D1117"/>
+  <rect x="0.5" y="0.5" width="899" height="319" rx="6"
+         fill="none" stroke="#00FF41" stroke-opacity="0.25"/><text x="450" y="30" fill="#00FF41" font-size="15" font-weight="600"
+         text-anchor="middle" font-family="monospace">◈ COMMIT FREQUENCY OVER TIME ◈</text><line x1="44" y1="272.0" x2="876" y2="272.0"
+                    stroke="#00FF41" stroke-opacity="0.12" stroke-width="1"/>
+                  <text x="36" y="272.0" fill="#00FF41" fill-opacity="0.5"
+                    font-size="10" text-anchor="end" dominant-baseline="middle"
+                    font-family="monospace">0</text><line x1="44" y1="217.3" x2="876" y2="217.3"
+                    stroke="#00FF41" stroke-opacity="0.12" stroke-width="1"/>
+                  <text x="36" y="217.3" fill="#00FF41" fill-opacity="0.5"
+                    font-size="10" text-anchor="end" dominant-baseline="middle"
+                    font-family="monospace">38</text><line x1="44" y1="164.0" x2="876" y2="164.0"
+                    stroke="#00FF41" stroke-opacity="0.12" stroke-width="1"/>
+                  <text x="36" y="164.0" fill="#00FF41" fill-opacity="0.5"
+                    font-size="10" text-anchor="end" dominant-baseline="middle"
+                    font-family="monospace">75</text><line x1="44" y1="109.3" x2="876" y2="109.3"
+                    stroke="#00FF41" stroke-opacity="0.12" stroke-width="1"/>
+                  <text x="36" y="109.3" fill="#00FF41" fill-opacity="0.5"
+                    font-size="10" text-anchor="end" dominant-baseline="middle"
+                    font-family="monospace">113</text><line x1="44" y1="56.0" x2="876" y2="56.0"
+                    stroke="#00FF41" stroke-opacity="0.12" stroke-width="1"/>
+                  <text x="36" y="56.0" fill="#00FF41" fill-opacity="0.5"
+                    font-size="10" text-anchor="end" dominant-baseline="middle"
+                    font-family="monospace">150</text><text x="44.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">DEC</text><text x="76.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">JAN</text><text x="140.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">FEB</text><text x="204.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">MAR</text><text x="284.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">APR</text><text x="348.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">MAY</text><text x="428.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">JUN</text><text x="492.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">JUL</text><text x="556.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">AUG</text><text x="636.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">SEP</text><text x="700.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">OCT</text><text x="764.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">NOV</text><text x="844.0" y="290" fill="#00FF41"
+                fill-opacity="0.55" font-size="10" text-anchor="middle"
+                font-family="monospace">DEC</text><path d="M44,241.8 C49.3,239.8 54.7,240.3 60,236 C65.3,231.7 70.7,215.8 76,215.8 C81.3,215.8 86.7,215.8 92,217.3 C97.3,218.7 102.7,242.2 108,246.1 C113.3,250 118.7,248.5 124,250.4 C129.3,252.3 134.7,261.9 140,261.9 C145.3,261.9 150.7,238.2 156,228.8 C161.3,219.4 166.7,212.5 172,205.8 C177.3,199 182.7,188.5 188,188.5 C193.3,188.5 198.7,237.6 204,246.1 C209.3,254.6 214.7,253.1 220,254.7 C225.3,256.4 230.7,256.9 236,259 C241.3,261.2 246.7,267.7 252,267.7 C257.3,267.7 262.7,230.2 268,230.2 C273.3,230.2 278.7,263.4 284,267.7 C289.3,272 294.7,272 300,272 C305.3,272 310.7,256.2 316,256.2 C321.3,256.2 326.7,270.6 332,270.6 C337.3,270.6 342.7,244.6 348,244.6 C353.3,244.6 358.7,244.6 364,244.6 C369.3,244.6 374.7,225.9 380,225.9 C385.3,225.9 390.7,246.1 396,246.1 C401.3,246.1 406.7,237.4 412,237.4 C417.3,237.4 422.7,250.9 428,254.7 C433.3,258.6 438.7,260.5 444,260.5 C449.3,260.5 454.7,256.2 460,256.2 C465.3,256.2 470.7,263.6 476,266.2 C481.3,268.9 486.7,272 492,272 C497.3,272 502.7,266.2 508,266.2 C513.3,266.2 518.7,270.6 524,270.6 C529.3,270.6 534.7,269.1 540,269.1 C545.3,269.1 550.7,272 556,272 C561.3,272 566.7,272 572,272 C577.3,272 582.7,272 588,272 C593.3,272 598.7,272 604,272 C609.3,272 614.7,272 620,272 C625.3,272 630.7,272 636,272 C641.3,272 646.7,272 652,272 C657.3,272 662.7,272 668,269.1 C673.3,266.2 678.7,247.5 684,247.5 C689.3,247.5 694.7,272 700,272 C705.3,272 710.7,257.6 716,253.3 C721.3,249 726.7,246.1 732,246.1 C737.3,246.1 742.7,254.7 748,254.7 C753.3,254.7 758.7,236.7 764,231.7 C769.3,226.6 774.7,224.5 780,224.5 C785.3,224.5 790.7,249 796,249 C801.3,249 806.7,249 812,240.3 C817.3,231.7 822.7,171.7 828,141 C833.3,110.2 838.7,56 844,56 C849.3,56 854.7,106.4 860,106.4 C865.3,106.4 870.7,105.4 876,105 L876,272 L44,272 Z"
+         fill="#003311" fill-opacity="0.85"/>
+      <path d="M44,241.8 C49.3,239.8 54.7,240.3 60,236 C65.3,231.7 70.7,215.8 76,215.8 C81.3,215.8 86.7,215.8 92,217.3 C97.3,218.7 102.7,242.2 108,246.1 C113.3,250 118.7,248.5 124,250.4 C129.3,252.3 134.7,261.9 140,261.9 C145.3,261.9 150.7,238.2 156,228.8 C161.3,219.4 166.7,212.5 172,205.8 C177.3,199 182.7,188.5 188,188.5 C193.3,188.5 198.7,237.6 204,246.1 C209.3,254.6 214.7,253.1 220,254.7 C225.3,256.4 230.7,256.9 236,259 C241.3,261.2 246.7,267.7 252,267.7 C257.3,267.7 262.7,230.2 268,230.2 C273.3,230.2 278.7,263.4 284,267.7 C289.3,272 294.7,272 300,272 C305.3,272 310.7,256.2 316,256.2 C321.3,256.2 326.7,270.6 332,270.6 C337.3,270.6 342.7,244.6 348,244.6 C353.3,244.6 358.7,244.6 364,244.6 C369.3,244.6 374.7,225.9 380,225.9 C385.3,225.9 390.7,246.1 396,246.1 C401.3,246.1 406.7,237.4 412,237.4 C417.3,237.4 422.7,250.9 428,254.7 C433.3,258.6 438.7,260.5 444,260.5 C449.3,260.5 454.7,256.2 460,256.2 C465.3,256.2 470.7,263.6 476,266.2 C481.3,268.9 486.7,272 492,272 C497.3,272 502.7,266.2 508,266.2 C513.3,266.2 518.7,270.6 524,270.6 C529.3,270.6 534.7,269.1 540,269.1 C545.3,269.1 550.7,272 556,272 C561.3,272 566.7,272 572,272 C577.3,272 582.7,272 588,272 C593.3,272 598.7,272 604,272 C609.3,272 614.7,272 620,272 C625.3,272 630.7,272 636,272 C641.3,272 646.7,272 652,272 C657.3,272 662.7,272 668,269.1 C673.3,266.2 678.7,247.5 684,247.5 C689.3,247.5 694.7,272 700,272 C705.3,272 710.7,257.6 716,253.3 C721.3,249 726.7,246.1 732,246.1 C737.3,246.1 742.7,254.7 748,254.7 C753.3,254.7 758.7,236.7 764,231.7 C769.3,226.6 774.7,224.5 780,224.5 C785.3,224.5 790.7,249 796,249 C801.3,249 806.7,249 812,240.3 C817.3,231.7 822.7,171.7 828,141 C833.3,110.2 838.7,56 844,56 C849.3,56 854.7,106.4 860,106.4 C865.3,106.4 870.7,105.4 876,105" fill="none" stroke="#00FF41" stroke-width="2"
+        stroke-linejoin="round" stroke-linecap="round"/><text x="450" y="308" fill="#00FF41" fill-opacity="0.45"
+         font-size="10" text-anchor="middle" font-family="monospace">1170 CONTRIBUTIONS / PEAK 150 / 53 WEEKS</text>
+</svg>
